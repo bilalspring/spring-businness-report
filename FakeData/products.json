@@ -1,0 +1,58 @@
+[
+  {
+    "id": "P001",
+    "name": "T-Shirt Basique",
+    "category": "Tops",
+    "price": 19.99,
+    "stock": 45
+  },
+  {
+    "id": "P002",
+    "name": "Jean Slim",
+    "category": "Bottoms",
+    "price": 49.99,
+    "stock": 30
+  },
+  {
+    "id": "P003",
+    "name": "Veste en Jean",
+    "category": "Outerwear",
+    "price": 79.99,
+    "stock": 15
+  },
+  {
+    "id": "P004",
+    "name": "Robe d'Ete",
+    "category": "Dresses",
+    "price": 39.99,
+    "stock": 25
+  },
+  {
+    "id": "P005",
+    "name": "Pull en Laine",
+    "category": "Tops",
+    "price": 59.99,
+    "stock": 20
+  },
+  {
+    "id": "P006",
+    "name": "Short Chino",
+    "category": "Bottoms",
+    "price": 29.99,
+    "stock": 35
+  },
+  {
+    "id": "P007",
+    "name": "Chemise Lin",
+    "category": "Tops",
+    "price": 44.99,
+    "stock": 18
+  },
+  {
+    "id": "P008",
+    "name": "Jupe Plissee",
+    "category": "Dresses",
+    "price": 34.99,
+    "stock": 22
+  }
+]
